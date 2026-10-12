@@ -1,0 +1,4 @@
+image: python:3.12.10-alpine
+release: "v1"
+host: notebook.lab.test
+storage: 1Gi
