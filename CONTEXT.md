@@ -1,6 +1,6 @@
 # Homelab
 
-A personal lab for demonstrating application delivery and recovery.
+A private personal homelab for running useful services and demonstrating application delivery and recovery. The single-node Kubernetes lab is the initial foundation; planned additions are tracked in ROADMAP.md.
 
 ## Language
 

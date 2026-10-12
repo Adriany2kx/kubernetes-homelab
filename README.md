@@ -1,6 +1,10 @@
 # Kubernetes homelab
 
-A single-node portfolio demonstration of GitOps delivery, restart recovery and manual disk-loss recovery. Read [CONTEXT.md](CONTEXT.md) for the glossary. Runtime demonstrations have **not** been executed on this Windows workstation; record your results with [the runbook](docs/demo.md).
+A private personal homelab, starting with single-node GitOps delivery, restart recovery and manual disk-loss recovery. Read [CONTEXT.md](CONTEXT.md) for the glossary. Runtime demonstrations have **not** been executed on this Windows workstation; record your results with [the runbook](docs/demo.md).
+
+## Personal homelab plans
+
+See [ROADMAP.md](ROADMAP.md) for staged additions and acceptance criteria. Keep private configuration, credentials, CA keys, backups and personal data outside tracked files. The local read-only Git daemon below serves the current lab; publishing this repository privately does not change Argo CD authentication or its source automatically.
 
 ## Architecture
 
